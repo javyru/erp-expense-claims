@@ -1,0 +1,4 @@
+interface:
+  display_name: "公司报销与招待申请"
+  short_description: "在公司 ERP 中上传发票、填写市内交通报销、提交餐饮招待申请与餐饮报销"
+  default_prompt: "用 $erp-expense-claims 根据我提供的票据和成本中心填写这笔报销。"
